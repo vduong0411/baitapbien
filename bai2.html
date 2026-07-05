@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 2 - Hiển thị tên và Tính tổng</title>
+</head>
+<body>
+<!-- Giao diện phần Nâng Cao -->
+<h2>Tính tổng hai số</h2>
+<input type="text" id="soA" placeholder="Số A"> <br><br>
+<input type="text" id="soB" placeholder="Số B"> <br><br>
+<button onclick="tinhTong()">Tính</button>
+
+<!-- Thẻ h1 để hiển thị kết quả tính tổng -->
+<h1 id="ketQuaTong">Kết quả sẽ hiển thị ở đây</h1>
+
+<script>
+    // 1. Phần cơ bản: Nhận tên bằng prompt và hiển thị ra màn hình
+    let tenNguoiDung = prompt("Mời bạn nhập tên của mình:");
+    document.write("<p>Xin chào: <b>" + tenNguoiDung + "</b></p>");
+    console.log("Tên người dùng nhập vào là:", tenNguoiDung);
+
+    // 2. Phần nâng cao: Hàm xử lý tính tổng khi click nút "Tính"
+    function tinhTong() {
+        // Lấy dữ liệu từ 2 ô input
+        let nhapA = document.getElementById("soA").value;
+        let nhapB = document.getElementById("soB").value;
+
+        // Ép kiểu dữ liệu chuỗi sang số bằng number() để tránh bị lỗi nối chuỗi
+        let a = Number(nhapA);
+        let b = Number(nhapB);
+
+        // Tính tổng
+        let tong = a + b;
+
+        // Hiển thị kết quả vào thẻ h1
+        document.getElementById("ketQuaTong").innerText = "Tổng là: " + tong;
+    }
+</script>
+</body>
+</html>

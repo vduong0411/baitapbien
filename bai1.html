@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 1 - Tính biểu thức</title>
+</head>
+<body>
+<h1>Kiểm tra kết quả Bài 1</h1>
+<script>
+    // Đề bài yêu cầu tính toán và giải thích bằng comment:
+    // Biểu thức gốc: 10 * (2 + '3') - '30' + 20 / '5' - 1 - ('11' + 5 / '6')
+
+    /*
+    GIẢI THÍCh:
+
+    Bước 1: Tính trong ngoặc trước:
+      - Ngoặc thứ nhất: (2 + '3') -> Số 2 cộng Chuỗi '3' thành phép nối chuỗi => Kết quả: '23' (Chuỗi)
+      - Ngoặc thứ hai: ('11' + 5 / '6')
+            + Tính toán tử chia trước: 5 / '6' -> Chuỗitự động ép thành Số 6 => 5 / 6 = 0.8333...
+            + Tiếp theo: '11' + 0.8333... -> Chuỗi cộng với Số => phép nối chuỗi => Kết quả: '110.83333333333333' (Chuỗi)
+
+    Lúc này biểu thức trở thành: 10 * '23' - '30' + 20 / '5' - 1 - '110.83333333333333'
+
+    Bước 2: Tính Nhân và Chia từ trái qua phải:
+      - 10 * '23' -> Toán tử nhân ép chuỗi thành Số => 10 * 23 = 230
+      - 20 / '5' -> Toán tử chia ép chuỗi thành Số  => 20 / 5 = 4
+
+    Lúc này biểu thức trở thành: 230 - '30' + 4 - 1 - '110.83333333333333'
+
+    Bước 3: Tính Cộng và Trừ từ trái qua phải
+      - 230 - '30' = 200 //toán tử trừ sẽ ép chuỗi thành số
+      - 200 + 4 = 204
+      - 204 - 1 = 203
+      - 203 - '110.83333333333333' = 92.16666666666667
+    */
+
+    // Tiến hành tính bằng Javascript để xuất kết quả:
+    let ketQua = 10 * (2 + '3') - '30' + 20 / '5' - 1 - ('11' + 5 / '6');
+
+    console.log(ketQua);
+    // Kết quả sẽ hiển thị là: 92.16666666666667
+</script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 4 - Tính Chu vi & Diện tích HCN</title>
+</head>
+<body>
+    <h1>Kiểm tra kết quả chu vi và diện tích</h1>
+    <script>
+        // Nhận chiều dài và chiều rộng từ người dùng
+        let nhapDai = prompt("Nhập vào chiều dài hình chữ nhật:");
+        let nhapRong = prompt("Nhập vào chiều rộng hình chữ nhật:");
+
+        // Ép kiểu sang dữ liệu dạng Số
+        let chieuDai = Number(nhapDai);
+        let chieuRong = Number(nhapRong);
+
+        // Công thức tính toán
+        let dienTich = chieuDai * chieuRong;
+        let chuVi = (chieuDai + chieuRong) * 2;
+
+        // In kết quả ra màn hình Console theo yêu cầu
+        console.log("Chiều dài:", chieuDai);
+        console.log("Chiều rộng:", chieuRong);
+        console.log("Diện tích hình chữ nhật là:", dienTich);
+        console.log("Chu vi hình chữ nhật là:", chuVi);
+    </script>
+</body>
+</html>
